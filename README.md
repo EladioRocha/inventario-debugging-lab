@@ -47,9 +47,11 @@ de red: reproduce las dos solicitudes que el servidor recibe después del timeou
 El repo contiene:
 
 - `.github/agents/investigador-de-bugs.agent.md`: el rol de solo lectura.
+- `.github/agents/gestor-de-pr.agent.md`: lectura y actualización confirmada de
+  metadatos de un PR.
 - `.github/skills/diagnosticar-bug/SKILL.md`: el método repetible.
-- `.mcp.json`: acceso de solo lectura a `issue_read` de GitHub para el harness
-  de Copilot.
+- `.mcp.json`: dos conexiones de mínimo privilegio: lectura de issues y gestión
+  controlada de metadatos de PR.
 
 En VS Code, selecciona el harness **Copilot**, abre `Chat: Open Customizations`,
 entra en **MCP Servers**, habilita `github-issues`, revisa la solicitud de
@@ -66,6 +68,9 @@ Verifica en Agent Debug Logs tanto la carga de la skill como la llamada a
 Si el identificador de la herramienta MCP no coincide con
 `github-issues/issue_read`, selecciónalo desde el editor de customizaciones y usa
 el nombre que muestre tu instalación de VS Code.
+
+La lista de herramientas disponibles y el ejercicio opcional de escritura de PR
+están documentados en [`docs/GITHUB_MCP.md`](docs/GITHUB_MCP.md).
 
 ## Reglas para quien toma la sesión
 

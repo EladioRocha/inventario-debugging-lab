@@ -8,6 +8,14 @@
         "X-MCP-Tools": "issue_read"
       },
       "tools": ["issue_read"]
+    },
+    "github-prs": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "X-MCP-Tools": "pull_request_read,update_pull_request"
+      },
+      "tools": ["pull_request_read", "update_pull_request"]
     }
   }
 }
