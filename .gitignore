@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.DS_Store
+
+# Solución local: no compartir con quien resuelve el laboratorio.
+docs/GUIA_INSTRUCTOR.md

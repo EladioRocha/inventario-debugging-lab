@@ -1,0 +1,36 @@
+{
+  "name": "inventario-debugging-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Laboratorio de debugging con evidencia, GitHub Copilot, Agent Skills y GitHub MCP",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "test:e2e": "jest --config ./test/jest-e2e.json",
+    "test:e2e:lab": "npm run test:e2e -- --runInBand inventory.e2e-spec.ts",
+    "test:e2e:retry": "npm run test:e2e -- --runInBand inventory.e2e-spec.ts -t \"reintento\"",
+    "test:e2e:legitimate": "npm run test:e2e -- --runInBand inventory.e2e-spec.ts -t \"legítimas\""
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.0.0",
+    "@nestjs/core": "^11.0.0",
+    "@nestjs/platform-express": "^11.0.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.0",
+    "@nestjs/testing": "^11.0.0",
+    "@types/express": "^5.0.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "@types/supertest": "^6.0.3",
+    "jest": "^30.0.0",
+    "supertest": "^7.1.0",
+    "ts-jest": "^29.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
